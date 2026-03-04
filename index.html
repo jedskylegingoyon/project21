@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Linus Torvalds – Creative Developer & Problem Solver</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="nav-container">
+        <div class="nav-bar">
+            <button class="nav-toggle" id="navToggle" aria-label="Menu" aria-expanded="false">☰</button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#about" aria-current="page">About Me</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <button class="theme-toggle" id="themeToggle">🌓 Dark mode</button>
+        </div>
+    </div>
+
+    <header>
+        <h1>Linus Torvalds</h1>
+        <p><strong>Web Developer | Creative Problem Solver</strong></p>
+    </header>
+
+    <main>
+        <section id="about">
+            <h2>About Me</h2>
+            <div class="about-content">
+                <p>I'm a passionate frontend enthusiast with a background in graphic design. I love transforming ideas into clean, semantic code. Currently expanding my skills in modern accessibility and responsive layouts. Outside of coding, I enjoy hiking, reading sci‑fi, and brewing the perfect cup of pour over coffee.</p>
+                <p>I believe that great digital experiences start with solid structure that's why I focus on writing meaningful markup before any styling or behaviour is added.</p>
+            </div>
+        </section>
+
+        <section id="projects">
+            <h2>Projects</h2>
+            <div class="project-grid">
+                <article class="project-card">
+                    <h3>EcoDash sustainability tracker</h3>
+                    <p>A lightweight dashboard that helps users monitor their daily carbon footprint. The focus was on screen‑reader friendly markup and logical content flow. Placeholder: data visualisation area (planned).</p>
+                </article>
+                <article class="project-card">
+                    <h3>Herbarium digitals</h3>
+                    <p>An online herbarium cataloguing native wildflowers. Each plant entry uses <code>&lt;article&gt;</code> and proper heading levels. Placeholder images and descriptions will be added once the structure is validated.</p>
+                </article>
+                <article class="project-card">
+                    <h3>Local library event calendar</h3>
+                    <p>A community calendar for a small public library. The prototype uses native HTML anchors and sections; future iterations will include microformats and better date markup. Currently showing placeholder event listings.</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="contact">
+            <h2>Contact</h2>
+            <div class="contact-grid">
+                <div class="contact-item"><span class="contact-icon">📧</span><p>Email: <a href="mailto:LinusTorvalds@gmail.com">LinusTorvalds@gmail.com</a></p></div>
+                <div class="contact-item"><span class="contact-icon">📱</span><p>Phone: <a href="tel:+15551234567">+1 (555) 123‑4567</a></p></div>
+                <div class="contact-item"><span class="contact-icon">🏢</span><p>Office: 123 Avenue, Suite 5, Webtown, CA 98765</p></div>
+            </div>
+
+            <!-- contact form with validation -->
+            <div class="contact-form">
+                <h3 style="margin-bottom:1.5rem; color:var(--accent-blue);">Send an Email</h3>
+                <form id="contactForm" novalidate>
+                    <div class="form-group">
+                        <label for="name">Name *</label>
+                        <input type="text" id="name" name="name" placeholder="Your name">
+                        <div class="error-message" id="nameError"></div>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email *</label>
+                        <input type="email" id="email" name="email" placeholder="your@email.com">
+                        <div class="error-message" id="emailError"></div>
+                    </div>
+                    <button type="submit" class="submit-btn">Submit</button>
+                    <div class="form-feedback" id="formFeedback"></div>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <h3>Let's connect</h3>
+        <ul>
+            <li>Email: <a href="mailto:LinusTorvalds@gmail.com">LinusTorvalds@gmail.com</a></li>
+            <li>LinkedIn: <a href="#">linkedin.com/in/Linus-Torvalds-dev</a></li>
+            <li>GitHub: <a href="#">github.com/Linus-Torvalds</a></li>
+            <li>Twitter: <a href="#">@Linus_codes</a></li>
+        </ul>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
